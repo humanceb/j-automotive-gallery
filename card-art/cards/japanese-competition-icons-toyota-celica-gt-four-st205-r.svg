@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 620" role="img" aria-label="Original CELICA GT-FOUR RARE card illustration">
+ <defs><linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#15323a"/><stop offset="1" stop-color="#263a45"/></linearGradient><linearGradient id="body" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#eef2e5"/><stop offset="1" stop-color="#35a99a"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".075"/></pattern><filter id="glow"><feGaussianBlur stdDeviation="13"/></filter></defs>
+ <rect width="480" height="620" fill="url(#bg)"/><rect width="480" height="620" fill="url(#grid)"/><path d="M0 88 480 10M0 150 480 72M0 212 480 134" stroke="#92e6d1" opacity=".45" stroke-width="2"/><path d="M36 170h115M322 218h122" stroke="#fff" opacity=".6" stroke-width="9"/>
+ <path d="M0 465 480 370v250H0Z" fill="#08151d" opacity=".7"/><path d="M0 477 480 382" stroke="#92e6d1" opacity=".55" stroke-width="2"/>
+ <path d="M35 427 Q232 384 462 415" fill="none" stroke="#35a99a" opacity=".5" stroke-width="24" filter="url(#glow)"/>
+ <ellipse cx="270" cy="405" rx="197" ry="18" fill="#000" opacity=".55"/>
+ <path d="M65 365 L89 337 L156 328 L194 301 L285 289 L346 297 L393 324 L444 331 L474 350 L475 376 L63 376Z" fill="url(#body)" stroke="#15323a" stroke-width="7" stroke-linejoin="round"/><path d="M205 306 L284 296 L338 302 L379 326 L183 326Z" fill="#172a34" stroke="#e7efed" stroke-width="4"/>
+ <path d="M95 342l35-5M132 335l35-3M401 330l59 13" fill="none" stroke="#92e6d1" stroke-width="6" stroke-linecap="round"/><path d="M84 363h23M444 354h24" stroke="#fff4d7" stroke-width="7" stroke-linecap="round"/>
+ <g><circle cx="154" cy="398" r="34" fill="#0b1116" stroke="#e7efed" stroke-width="6"/><circle cx="154" cy="398" r="19" fill="none" stroke="#92e6d1" stroke-width="3"/><path d="M135 398h38M154 379v38" stroke="#35a99a" stroke-width="3"/></g><g><circle cx="397" cy="398" r="34" fill="#0b1116" stroke="#e7efed" stroke-width="6"/><circle cx="397" cy="398" r="19" fill="none" stroke="#92e6d1" stroke-width="3"/><path d="M378 398h38M397 379v38" stroke="#35a99a" stroke-width="3"/></g>
+ <path d="M27 37h43M27 45h26M426 37h27M439 45h14" stroke="#92e6d1" stroke-width="2"/>
+ <text x="28" y="78" fill="#e7efed" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">J / CARDEX     COMPETITION ARCHIVE</text>
+ <text x="25" y="132" fill="#e7efed" font-family="Georgia,serif" font-size="34" font-weight="bold" letter-spacing="-1">CELICA GT-FOUR</text>
+ <text x="29" y="159" fill="#92e6d1" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">ST205 / TURBO 4WD</text>
+ <path d="M28 490H452" stroke="#e7efed" opacity=".5"/><text x="29" y="526" fill="#e7efed" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">1994  /  RARE</text>
+ <text x="29" y="564" fill="#92e6d1" font-family="Georgia,serif" font-size="18">TURBO · FULL-TIME 4WD</text>
+ <text x="29" y="594" fill="#e7efed" opacity=".66" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">ORIGINAL VECTOR POSTER · ARCHIVE ART</text></svg>
